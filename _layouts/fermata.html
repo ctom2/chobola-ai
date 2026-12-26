@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<style>
+  body {
+    font: 14px/1.4 ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+    background: #faf9f5;
+    color: #3a372f;
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 6rem;
+  }
+
+  h1, h2 { font-size: 14px; font-weight: 600; }
+  h1 { margin: 0 0 1rem; }
+  h2 { color: #ff3b00; margin: 1.9rem 0 0.5rem; }
+
+  p { margin: 0 0 0.7rem; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { margin-bottom: 0.35rem; }
+
+  a { color: #ff3b00; text-decoration: none; border-bottom: 1px solid rgba(255, 59, 0, 0.35); }
+  a:hover { border-bottom-color: #ff3b00; }
+
+  .muted { color: #9a978d; }
+
+  .app-head {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0 0 1rem;
+  }
+  .app-head h1 { margin: 0; }
+  .app-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 11px;
+    flex-shrink: 0;
+  }
+
+  .badge {
+    display: inline-block;
+    margin: 0.4rem 0 0.2rem;
+    padding: 0.45rem 0.75rem;
+    border: 1px solid rgba(58, 55, 47, 0.18);
+    border-radius: 6px;
+    color: #9a978d;
+    background: #f3f1ea;
+    cursor: default;
+  }
+
+  .gallery {
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    padding: 0.15rem 0 0.6rem;
+    margin: 0.4rem 0 0.2rem;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .gallery img {
+    height: 280px;
+    width: auto;
+    border-radius: 14px;
+    border: 1px solid rgba(58, 55, 47, 0.12);
+    scroll-snap-align: start;
+    flex-shrink: 0;
+    background: #111;
+  }
+</style>
+</head>
+<body>
+{{ content }}
+</body>
+</html>
