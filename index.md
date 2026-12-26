@@ -28,7 +28,6 @@ I also run and race, currently 1:45 for the half marathon and 4:08 for the full,
 - [Plyscope chess opening trainer](https://plyscope.com), free client-side trainer with no sign-up, backed by a 60M-game Lichess opening book.
 - [Fermata Bayer RAW iOS camera](/fermata), Bayer RAW iOS camera app with no extra post-processing, manual focus, live histogram, and one-tap Vivid color.
 - [Severka live sky wallpaper](https://severka.app), Mac menu-bar app and dynamic macOS wallpaper showing the live sky, Milky Way, and constellations for your location and time.
-- [directed.app](https://directed.app), a free QR code generator. no signup, no expiry, nothing leaves the page.
 
 ## education
 
