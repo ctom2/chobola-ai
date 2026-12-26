@@ -23,10 +23,11 @@ I also run and race, currently 1:45 for the half marathon and 4:08 for the full,
 - <span class="muted">2023</span> **Privacy risks in medical AI**. AISec. [paper](https://arxiv.org/pdf/2212.01082) [code](https://github.com/ctom2/seg-mia)
 - <span class="muted">2021</span> **Few-shot learning**, 2nd at MetaDL. AAAI. [paper](http://proceedings.mlr.press/v140/chobola21a/chobola21a.pdf) [code](https://github.com/ctom2/few-shot-comp)
 
-## tinkering
+## projects
 
-- [plyscope.com](https://plyscope.com), opening and endgame analysis for chess.com and lichess accounts. runs stockfish in the browser, no backend.
-- [directed.app](https://directed.app), a free QR code generator. no signup, no expiry, nothing leaves the page.
+- [Plyscope chess opening trainer](https://plyscope.com), free client-side trainer with no sign-up, backed by a 60M-game Lichess opening book.
+- [Fermata Bayer RAW iOS camera](/fermata), Bayer RAW iOS camera app with no extra post-processing, manual focus, live histogram, and one-tap Vivid color.
+- [Severka live sky wallpaper](https://severka.app), Mac menu-bar app and dynamic macOS wallpaper showing the live sky, Milky Way, and constellations for your location and time.
 
 ## education
 
