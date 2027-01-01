@@ -9,6 +9,8 @@ Machine learning researcher. Finishing a PhD at TU Munich, first-author papers a
 
 On the side I build small software and train for endurance races.
 
+Right now I'm training for a half Ironman and tinkering with whatever itch comes next.
+
 ## research
 
 - <span class="muted">2025</span> **Noise2Detail**, data-free denoising. MICCAI. [paper](https://arxiv.org/pdf/2510.15611) [code](https://github.com/ctom2/noise2detail)
@@ -25,6 +27,6 @@ On the side I build small software and train for endurance races.
 
 ## running
 
-Half marathon 1:45. Marathon 4:08.
+1:45 for the half marathon and 4:08 for the full, with podium ambitions I have no intention of giving up on. Around 1700 on <a href="https://www.chess.com/member/frequentpath">chess.com</a>, too.
 
 <p class="muted"><a href="https://x.com/zeroxtom">x</a> <a href="https://linkedin.com/in/tchobola">linkedin</a> <a href="https://github.com/ctom2/">github</a> <a href="https://scholar.google.com/citations?user=KoL2wdQAAAAJ">scholar</a></p>
