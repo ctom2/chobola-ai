@@ -5,7 +5,7 @@ title: Tomáš Chobola
 
 # Tomáš Chobola
 
-Machine learning researcher. Finishing a PhD at TU Munich, first-author papers at ECCV, ICCV Workshop, AAAI and MICCAI, 200+ citations.
+Machine learning researcher. Finishing a PhD at TU Munich, first-author papers at ECCV and MICCAI plus ICCV and AAAI workshops, 200+ citations.
 
 On the side I build small software and train for endurance races.
 
@@ -15,7 +15,7 @@ On the side I build small software and train for endurance races.
 - <span class="muted">2024</span> **CoLIE**, low-light image enhancement. ECCV. [paper](https://arxiv.org/abs/2407.12511) [code](https://github.com/ctom2/colie)
 - <span class="muted">2023</span> **CiDeR**, zero-shot image restoration. ICCV Workshop. [paper](https://arxiv.org/abs/2310.02097) [code](https://github.com/ctom2/cider)
 - <span class="muted">2023</span> **Privacy risks in medical AI**. AISec. [paper](https://arxiv.org/pdf/2212.01082) [code](https://github.com/ctom2/seg-mia)
-- <span class="muted">2021</span> **Few-shot learning**, 2nd at MetaDL. AAAI. [paper](http://proceedings.mlr.press/v140/chobola21a/chobola21a.pdf) [code](https://github.com/ctom2/few-shot-comp)
+- <span class="muted">2021</span> **Few-shot learning**. AAAI Workshop (MetaDL, 2nd place). [paper](http://proceedings.mlr.press/v140/chobola21a/chobola21a.pdf) [code](https://github.com/ctom2/few-shot-comp)
 
 ## things I made
 
