@@ -25,7 +25,7 @@ Right now I'm training for a half Ironman and tinkering with whatever itch comes
 - [Severka](https://severka.app). Mac menu-bar app and wallpaper showing the live sky above you, Milky Way and constellations included.
 - [Fermata](/fermata). iPhone camera for Bayer RAW photos with no extra processing and manual focus.
 
-## running
+## running and chess
 
 1:45 for the half marathon and 4:08 for the full, with podium ambitions I have no intention of giving up on. Around 1700 on <a href="https://www.chess.com/member/frequentpath">chess.com</a>, too.
 
