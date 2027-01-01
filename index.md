@@ -27,6 +27,10 @@ Right now I'm training for a half Ironman and tinkering with whatever itch comes
 
 ## running
 
-1:45 for the half marathon and 4:08 for the full, with podium ambitions I have no intention of giving up on. Around 1700 on <a href="https://www.chess.com/member/frequentpath">chess.com</a>, too.
+1:45 for the half marathon and 4:08 for the full, with podium ambitions I have no intention of giving up on.
+
+## chess
+
+Around 1700 on <a href="https://www.chess.com/member/frequentpath">chess.com</a>.
 
 <p class="muted"><a href="https://x.com/zeroxtom">x</a> <a href="https://linkedin.com/in/tchobola">linkedin</a> <a href="https://github.com/ctom2/">github</a> <a href="https://scholar.google.com/citations?user=KoL2wdQAAAAJ">scholar</a></p>
